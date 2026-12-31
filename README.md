@@ -9,12 +9,10 @@ I’ve been coding since I was 12, starting with HTML and JavaScript. I like bui
 <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="assets/badges/c.png" alt="C" height="28"></a>
 <a href="https://isocpp.org/"><img src="assets/badges/cpp.png" alt="C++" height="28"></a>
 <a href="https://www.rust-lang.org/"><img src="assets/badges/rust.png" alt="Rust" height="28"></a>
-
 <a href="https://www.compuphase.com/pawn/"><img src="assets/badges/pawn.png" alt="Pawn" height="28"></a>
+<a href="https://www.lua.org/"><img src="assets/badges/lua.png" alt="Lua" height="28"></a>
 
 ## Game Modding
-
-<a href="https://www.lua.org/"><img src="assets/badges/lua.png" alt="Lua" height="28"></a>
 
 <a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"><img src="assets/badges/gta-san-andreas.png" alt="GTA: San Andreas" height="28"></a>
 <a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"><img src="assets/badges/gta-v.png" alt="GTA V" height="28"></a>
@@ -26,7 +24,6 @@ I mod GTA: SA and GTA V, and I’ve built a few private tools to make it easier.
 
 <a href="https://www.blender.org/"><img src="assets/badges/blender.png" alt="Blender" height="28"></a>
 <a href="https://www.zmodeler3.com/"><img src="assets/badges/zmodeler.png" alt="ZModeler" height="28"></a>
-
 <a href="https://en.wikipedia.org/wiki/3D_modeling"><img src="assets/badges/vehicle-map-modeling.png" alt="Vehicle & Map Modeling" height="28"></a>
 <a href="https://en.wikipedia.org/wiki/Level_design"><img src="assets/badges/mapping.png" alt="Mapping" height="28"></a>
 
@@ -37,9 +34,7 @@ Maps, vehicles and general models. I’ve mapped for SA-MP and GTA V (FiveM, and
 <a href="https://nodejs.org/"><img src="assets/badges/nodedotjs.png" alt="Node.js" height="28"></a>
 <a href="https://svelte.dev/"><img src="assets/badges/svelte.png" alt="Svelte" height="28"></a>
 <a href="https://laravel.com/"><img src="assets/badges/laravel.png" alt="Laravel" height="28"></a>
-
-**Also exploring**
-
+<br><strong>Also exploring</strong><br>
 <a href="https://tauri.app/"><img src="assets/badges/tauri.png" alt="Tauri" height="28"></a>
 <a href="https://github.com/chromiumembedded/cef"><img src="assets/badges/cef.png" alt="CEF" height="28"></a>
 <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><img src="assets/badges/webview2.png" alt="WebView2" height="28"></a>
@@ -68,9 +63,7 @@ Maps, vehicles and general models. I’ve mapped for SA-MP and GTA V (FiveM, and
 <a href="https://git-scm.com/"><img src="assets/badges/git.png" alt="Git" height="28"></a>
 <a href="https://github.com/features/actions"><img src="assets/badges/github-actions.png" alt="GitHub Actions" height="28"></a>
 <a href="https://www.docker.com/"><img src="assets/badges/docker.png" alt="Docker" height="28"></a>
-
-**Dual boot**
-
+<br><strong>Dual boot</strong><br>
 <a href="https://www.microsoft.com/windows"><img src="assets/badges/windows-11.png" alt="Windows 11" height="28"></a>
 <a href="https://archlinux.org/"><img src="assets/badges/arch-linux.png" alt="Arch Linux" height="28"></a>
 
@@ -112,3 +105,7 @@ Also [Pingora](https://github.com/cloudflare/pingora), for network services in R
 <a href="https://en.wikipedia.org/wiki/Spanish_language"><img src="assets/badges/es.png" alt="ES" height="28"></a>
 <a href="https://en.wikipedia.org/wiki/Italian_language"><img src="assets/badges/it.png" alt="IT" height="28"></a>
 <a href="https://en.wikipedia.org/wiki/French_language"><img src="assets/badges/fr.png" alt="FR" height="28"></a>
+
+## GitHub Stats
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=paragon506&show_icons=true&theme=dark&hide_border=true)
