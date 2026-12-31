@@ -22,8 +22,8 @@ I’ve been coding since I was 12, starting with HTML and JavaScript. I like bui
 
 [![Lua](https://img.shields.io/badge/Lua-242424?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
 
-[![GTA: San Andreas](assets/gta-sa.svg)](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas)
-[![GTA V](assets/gta-v.svg)](https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)
+[![GTA: San Andreas](assets/gta-sa.svg?v=2)](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas)
+[![GTA V](assets/gta-v.svg?v=2)](https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)
 [![CLEO](assets/cleo.svg)](https://cleo.li/ "CLEO")
 [![ASI Plugins](assets/asi.svg)](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 [![GTA V Natives](assets/natives.svg)](https://docs.fivem.net/natives/ "GTA V Natives")
@@ -32,8 +32,8 @@ I’ve been coding since I was 12, starting with HTML and JavaScript. I like bui
 [![FiveM](https://img.shields.io/badge/FiveM-242424?style=for-the-badge&logo=fivem&logoColor=white)](https://fivem.net/)
 [![RageMP](assets/ragemp.svg)](https://rage.mp/)
 
-[![RenderWare](https://img.shields.io/badge/RenderWare_(GTA_SA_Modding)-242424?style=for-the-badge)](https://en.wikipedia.org/wiki/RenderWare)
-[![RAGE](https://img.shields.io/badge/RAGE-242424?style=for-the-badge)](https://en.wikipedia.org/wiki/Rockstar_Advanced_Game_Engine)
+[![RenderWare](assets/renderware.svg)](https://en.wikipedia.org/wiki/RenderWare)
+[![RAGE](https://img.shields.io/badge/RAGE-242424?style=for-the-badge&logo=rockstargames&logoColor=white)](https://en.wikipedia.org/wiki/Rockstar_Advanced_Game_Engine)
 
 I mod GTA: SA and GTA V with CLEO, .asi and natives, and I’ve built a few private tools to make it easier.
 
