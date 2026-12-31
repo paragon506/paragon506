@@ -4,17 +4,46 @@ I've been into programming since I was 12, starting with HTML and JavaScript. I 
 
 ## Languages & Markup
 
-[![C](https://img.shields.io/badge/C-242424?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language) "C")
-[![C++](https://img.shields.io/badge/C%2B%2B-242424?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/ "C++")
-[![C#](https://img.shields.io/badge/C%23-242424?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/ "C#")
-[![Rust](https://img.shields.io/badge/Rust-242424?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/ "Rust")
+[![C](https://img.shields.io/badge/C-242424?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![C++](https://img.shields.io/badge/C%2B%2B-242424?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![C#](assets/csharp.svg)](https://learn.microsoft.com/dotnet/csharp/ "C#")
+[![Rust](https://img.shields.io/badge/Rust-242424?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 
-[![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/docs/Web/JavaScript "JavaScript")
-[![Pawn](https://img.shields.io/badge/Pawn-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDIuMmEzLjEgMy4xIDAgMSAwIDAgNi4yIDMuMSAzLjEgMCAwIDAgMC02LjJaTTkuNSA5LjRoNWwtLjggNS4yIDIuOCAzLjFINy41bDIuOC0zLjEtLjgtNS4yWk02IDE5aDEydjIuNUg2eiIvPjwvc3ZnPg%3D%3D)](https://www.compuphase.com/pawn/)
-[![Blood](https://img.shields.io/badge/BloodLang-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDIuMWMtLjQgMC0uNy4yLS45LjVMNS42IDEwYy0xLjQgMi0yLjEgMy45LTIuMSA1LjhhOC41IDguNSAwIDAgMCAxNyAwYzAtMS45LS43LTMuOC0yLjEtNS44bC01LjUtNy40YTEuMSAxLjEgMCAwIDAtLjktLjVaIi8%2BPC9zdmc%2B&logoColor=white)](https://blood-lang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Pawn](assets/pawn.svg)](https://www.compuphase.com/pawn/ "Pawn")
+[![BloodLang](assets/bloodlang.svg)](https://blood-lang.org/ "BloodLang")
 
 [![HTML5](https://img.shields.io/badge/HTML5-242424?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-242424?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![CSS3](assets/css3.svg)](https://developer.mozilla.org/docs/Web/CSS "CSS3")
+
+## Game Modding
+
+[![Lua](https://img.shields.io/badge/Lua-242424?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
+
+![GTA: San Andreas](assets/gta-sa.svg)
+![GTA V](assets/gta-v.svg)
+[![CLEO](assets/cleo.svg)](https://cleo.li/ "CLEO")
+![ASI Plugins](assets/asi.svg)
+[![GTA V Natives](assets/natives.svg)](https://docs.fivem.net/natives/ "GTA V Natives")
+
+![SA-MP](assets/sa-mp.svg)
+[![FiveM](https://img.shields.io/badge/FiveM-242424?style=for-the-badge&logo=fivem&logoColor=white)](https://fivem.net/)
+![RageMP](assets/ragemp.svg)
+
+![RenderWare](https://img.shields.io/badge/RenderWare_(GTA_SA_Modding)-242424?style=for-the-badge)
+![RAGE](https://img.shields.io/badge/RAGE-242424?style=for-the-badge)
+
+I mod GTA: San Andreas and GTA V with CLEO scripts, .asi plugins and GTA V natives. I've also built several private tools that make developing them easier.
+
+## 3D Modeling & Mapping
+
+[![Blender](https://img.shields.io/badge/Blender-242424?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+[![ZModeler](assets/zmodeler.svg)](https://www.zmodeler3.com/ "ZModeler")
+
+![Vehicle & Map Modeling](assets/modeling.svg)
+![Mapping](assets/mapping.svg)
+
+I model maps, vehicles and general assets, and I've done mapping for SA-MP and GTA V (FiveM, and previously RageMP).
 
 ## Frameworks & Development
 
@@ -27,25 +56,25 @@ I've been into programming since I was 12, starting with HTML and JavaScript. I 
 **Also exploring**
 
 [![Tauri](https://img.shields.io/badge/Tauri-242424?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app/)
-[![CEF](https://img.shields.io/badge/CEF-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgM2gxOGEyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJIM2EyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMlptMCA1djExaDE4VjhIM1ptMS0zdjFoMVY1SDRabTMgMHYxaDFWNUg3Wm0zIDB2MWgxVjVoLTFaIi8%2BPC9zdmc%3D)](https://github.com/chromiumembedded/cef)
-[![WebView2](https://img.shields.io/badge/WebView2-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgMi41aDE4QTEuNSAxLjUgMCAwIDEgMjIuNSA0djE2YTEuNSAxLjUgMCAwIDEtMS41IDEuNUgzQTEuNSAxLjUgMCAwIDEgMS41IDIwVjRBMS41IDEuNSAwIDAgMSAzIDIuNVptMCA1djEyaDE4di0xMkgzWm0xLjMtM3YxaDF2LTFoLTFabTMgMHYxaDF2LTFoLTFabTMgMHYxaDF2LTFoLTFaIi8%2BPC9zdmc%2B)](https://developer.microsoft.com/microsoft-edge/webview2/)
+[![CEF](assets/cef.svg)](https://github.com/chromiumembedded/cef "CEF")
+[![WebView2](assets/webview2.svg)](https://developer.microsoft.com/microsoft-edge/webview2/ "WebView2")
 
 ## Networking & Infrastructure
 
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-242424?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
 [![Nginx](https://img.shields.io/badge/Nginx-242424?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
 
-[![Firewalls](https://img.shields.io/badge/Firewalls-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDIgMy41IDV2Ni4yYzAgNS4xIDMuNSA5IDguNSAxMC44IDUtMS44IDguNS01LjcgOC41LTEwLjhWNUwxMiAyWm0wIDIuMiA2LjMgMi4ydjQuOGMwIDMuOS0yLjUgNy02LjMgOC42LTMuOC0xLjYtNi4zLTQuNy02LjMtOC42VjYuNEwxMiA0LjJaIi8%2BPC9zdmc%3D)](https://en.wikipedia.org/wiki/Firewall_(computing))
-[![Virtual Machines](https://img.shields.io/badge/Virtual_Machines-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgM2gxOHYxMkgzVjNabTIgMnY4aDE0VjVINVptLTMgMTJoMjB2Mkgydi0yWm01IDNoMTB2Mkg3di0yWiIvPjwvc3ZnPg%3D%3D)](https://en.wikipedia.org/wiki/Virtual_machine)
-[![Private Servers](https://img.shields.io/badge/Private_Servers-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNmEyIDIgMCAwIDEgMiAydjRhMiAyIDAgMCAxLTIgMkg0YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yWm0wIDEwaDE2YTIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDEtMiAySDRhMiAyIDAgMCAxLTItMnYtNGEyIDIgMCAwIDEgMi0yWm0yLTd2MmgyVjZINlptMCAxMHYyaDJ2LTJINlptNC0xMHYyaDlWNmgtOVptMCAxMHYyaDl2LTJoLTlaIi8%2BPC9zdmc%3D)](https://en.wikipedia.org/wiki/Private_network)
+[![Firewalls](assets/firewalls.svg)](https://en.wikipedia.org/wiki/Firewall_(computing) "Firewalls")
+[![Virtual Machines](assets/virtual-machines.svg)](https://en.wikipedia.org/wiki/Virtual_machine "Virtual Machines")
+[![Private Servers / VPS](assets/private-servers.svg)](https://en.wikipedia.org/wiki/Virtual_private_server "Private Servers / VPS")
 
-[![Kernel Shield Hosting](https://img.shields.io/badge/Kernel_Shield_Hosting-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgM2gxNmEyIDIgMCAwIDEgMiAydjRhMiAyIDAgMCAxLTIgMkg0YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yWm0wIDEwaDE2YTIgMiAwIDAgMSAyIDJ2NGEyIDIgMCAwIDEtMiAySDRhMiAyIDAgMCAxLTItMnYtNGEyIDIgMCAwIDEgMi0yWm0yLTd2MmgyVjZINlptMCAxMHYyaDJ2LTJINlptNC0xMHYyaDlWNmgtOVptMCAxMHYyaDl2LTJoLTlaIi8%2BPC9zdmc%3D)](https://kernelshield.xyz/)
+[![Kernel Shield Hosting](assets/kernel-shield.svg)](https://kernelshield.xyz/ "Kernel Shield Hosting")
 
 ## Security & Testing
 
-[![Pentesting](https://img.shields.io/badge/Pentesting-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDIgMy41IDV2Ni4yYzAgNS4xIDMuNSA5IDguNSAxMC44IDUtMS44IDguNS01LjcgOC41LTEwLjhWNUwxMiAyWm0wIDIuMiA2LjMgMi4ydjQuOGMwIDMuOS0yLjUgNy02LjMgOC42LTMuOC0xLjYtNi4zLTQuNy02LjMtOC42VjYuNEwxMiA0LjJaIi8%2BPC9zdmc%3D)]()
-[![Nmap](https://img.shields.io/badge/Nmap-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwLjUgMmE4LjUgOC41IDAgMSAwIDUuMyAxNS4xbDQuMiA0LjIgMS40LTEuNC00LjItNC4yQTguNSA4LjUgMCAwIDAgMTAuNSAyWm0wIDJhNi41IDYuNSAwIDEgMSAwIDEzIDYuNSA2LjUgMCAwIDEgMC0xM1ptLS44IDJ2M0g3djJoMi43djNoMnYtM2gyLjdWOWgtMi43VjZoLTJaIi8%2BPC9zdmc%3D)](https://nmap.org/)
-[![Fuzzing](https://img.shields.io/badge/Fuzzing-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJhMyAzIDAgMCAwLTMgM0g3YTMgMyAwIDAgMC0zIDN2MkgydjJoMnYySDJ2MmgydjFhMyAzIDAgMCAwIDMgM2gyYTMgMyAwIDAgMCA2IDBoMmEzIDMgMCAwIDAgMy0zdi0xaDJ2LTJoLTJ2LTJoMnYtMmgtMlY4YTMgMyAwIDAgMC0zLTNoLTJhMyAzIDAgMCAwLTMtM1ptLTMgOGExLjUgMS41IDAgMSAxIDAgMyAxLjUgMS41IDAgMCAxIDAtM1ptNiAwYTEuNSAxLjUgMCAxIDEgMCAzIDEuNSAxLjUgMCAwIDEgMC0zWm0tMyA0IDIgM2gtNGwyLTNaIi8%2BPC9zdmc%3D)]()
+[![Pentesting](assets/pentesting.svg)](https://en.wikipedia.org/wiki/Penetration_test "Pentesting")
+[![Nmap](assets/nmap.svg)](https://nmap.org/ "Nmap")
+[![Fuzzing](assets/fuzzing.svg)](https://en.wikipedia.org/wiki/Fuzzing "Fuzzing")
 
 ## Databases
 
@@ -55,12 +84,16 @@ I've been into programming since I was 12, starting with HTML and JavaScript. I 
 
 ## Tools & Environment
 
+[![Bash](https://img.shields.io/badge/Bash-242424?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Linux](https://img.shields.io/badge/Linux-242424?style=for-the-badge&logo=linux&logoColor=white)](https://kernel.org/)
+![Linux CLI Tools](assets/linux-tools.svg)
+
 [![Zed](https://img.shields.io/badge/Zed-242424?style=for-the-badge&logo=zedindustries&logoColor=white)](https://zed.dev/)
 [![Git](https://img.shields.io/badge/Git-242424?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
 **Dual boot**
 
-[![Windows 11](https://img.shields.io/badge/Windows_11-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIgNC4yIDEwLjcgM3Y4SDJWNC4yWm0xMC4yLTEuNEwyMiAxLjVWMTFoLTkuOFYyLjhaTTIgMTIuMmg4Ljd2OEwyIDE4Ljl2LTYuN1ptMTAuMiAwSDIydjkuNWwtOS44LTEuM3YtOC4yWiIvPjwvc3ZnPg%3D%3D)](https://www.microsoft.com/windows)
+[![Windows 11](assets/windows11.svg)](https://www.microsoft.com/windows "Windows 11")
 [![Arch Linux](https://img.shields.io/badge/Arch_Linux-242424?style=for-the-badge&logo=archlinux&logoColor=white)](https://archlinux.org/)
 
 ## Projects
@@ -91,7 +124,7 @@ Currently working on multiple projects using both.
 
 ## Languages
 
-![English](https://img.shields.io/badge/EN-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIwWm03LjkgOWgtM2ExNSAxNSAwIDAgMC0xLjMtNS40QTguMSA4LjEgMCAwIDEgMTkuOSAxMVpNMTIgNC4xYzEuMiAxLjYgMiA0LjEgMi4yIDYuOUg5LjhjLjItMi44IDEtNS4zIDIuMi02LjlaTTQuMSAxM2gzYTE1IDE1IDAgMCAwIDEuMyA1LjRBOC4xIDguMSAwIDAgMSA0LjEgMTNabTMtMmgtM2E4LjEgOC4xIDAgMCAxIDQuMy01LjRBMTUgMTUgMCAwIDAgNy4xIDExWm00LjkgOC45Yy0xLjItMS42LTItNC4xLTIuMi02LjloNC40Yy0uMiAyLjgtMSA1LjMtMi4yIDYuOVptMy42LTEuNWExNSAxNSAwIDAgMCAxLjMtNS40aDNhOC4xIDguMSAwIDAgMS00LjMgNS40WiIvPjwvc3ZnPg%3D%3D)
-![Spanish](https://img.shields.io/badge/ES-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIwWm03LjkgOWgtM2ExNSAxNSAwIDAgMC0xLjMtNS40QTguMSA4LjEgMCAwIDEgMTkuOSAxMVpNMTIgNC4xYzEuMiAxLjYgMiA0LjEgMi4yIDYuOUg5LjhjLjItMi44IDEtNS4zIDIuMi02LjlaTTQuMSAxM2gzYTE1IDE1IDAgMCAwIDEuMyA1LjRBOC4xIDguMSAwIDAgMSA0LjEgMTNabTMtMmgtM2E4LjEgOC4xIDAgMCAxIDQuMy01LjRBMTUgMTUgMCAwIDAgNy4xIDExWm00LjkgOC45Yy0xLjItMS42LTItNC4xLTIuMi02LjloNC40Yy0uMiAyLjgtMSA1LjMtMi4yIDYuOVptMy42LTEuNWExNSAxNSAwIDAgMCAxLjMtNS40aDNhOC4xIDguMSAwIDAgMS00LjMgNS40WiIvPjwvc3ZnPg%3D%3D)
-![Italian](https://img.shields.io/badge/IT-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIwWm03LjkgOWgtM2ExNSAxNSAwIDAgMC0xLjMtNS40QTguMSA4LjEgMCAwIDEgMTkuOSAxMVpNMTIgNC4xYzEuMiAxLjYgMiA0LjEgMi4yIDYuOUg5LjhjLjItMi44IDEtNS4zIDIuMi02LjlaTTQuMSAxM2gzYTE1IDE1IDAgMCAwIDEuMyA1LjRBOC4xIDguMSAwIDAgMSA0LjEgMTNabTMtMmgtM2E4LjEgOC4xIDAgMCAxIDQuMy01LjRBMTUgMTUgMCAwIDAgNy4xIDExWm00LjkgOC45Yy0xLjItMS42LTItNC4xLTIuMi02LjloNC40Yy0uMiAyLjgtMSA1LjMtMi4yIDYuOVptMy42LTEuNWExNSAxNSAwIDAgMCAxLjMtNS40aDNhOC4xIDguMSAwIDAgMS00LjMgNS40WiIvPjwvc3ZnPg%3D%3D)
-![French](https://img.shields.io/badge/FR-242424?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggfill="white" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/></svg>)
+![EN](assets/en.svg)
+![ES](assets/es.svg)
+![IT](assets/it.svg)
+![FR](assets/fr.svg)
