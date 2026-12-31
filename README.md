@@ -1,6 +1,8 @@
-# Hi, I'm Paragon
+![Paragon](assets/banner.svg)
 
-I've been into programming since I was 12, starting with HTML and JavaScript. I enjoy building things, testing new apps and tools, figuring out how they work, and contributing whenever I find something worth improving. I'm also always happy to help out wherever I can.
+# Hiya, I’m Paragon
+
+I’ve been coding since I was 12, starting with HTML and JavaScript. I like building things, poking at new tools and fixing what needs fixing. Always happy to help.
 
 ## Languages & Markup
 
@@ -20,30 +22,30 @@ I've been into programming since I was 12, starting with HTML and JavaScript. I 
 
 [![Lua](https://img.shields.io/badge/Lua-242424?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
 
-![GTA: San Andreas](assets/gta-sa.svg)
-![GTA V](assets/gta-v.svg)
+[![GTA: San Andreas](assets/gta-sa.svg)](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas)
+[![GTA V](assets/gta-v.svg)](https://en.wikipedia.org/wiki/Grand_Theft_Auto_V)
 [![CLEO](assets/cleo.svg)](https://cleo.li/ "CLEO")
-![ASI Plugins](assets/asi.svg)
+[![ASI Plugins](assets/asi.svg)](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 [![GTA V Natives](assets/natives.svg)](https://docs.fivem.net/natives/ "GTA V Natives")
 
-![SA-MP](assets/sa-mp.svg)
+[![SA-MP](assets/sa-mp.svg)](https://sampwiki.blast.hk/)
 [![FiveM](https://img.shields.io/badge/FiveM-242424?style=for-the-badge&logo=fivem&logoColor=white)](https://fivem.net/)
-![RageMP](assets/ragemp.svg)
+[![RageMP](assets/ragemp.svg)](https://rage.mp/)
 
-![RenderWare](https://img.shields.io/badge/RenderWare_(GTA_SA_Modding)-242424?style=for-the-badge)
-![RAGE](https://img.shields.io/badge/RAGE-242424?style=for-the-badge)
+[![RenderWare](https://img.shields.io/badge/RenderWare_(GTA_SA_Modding)-242424?style=for-the-badge)](https://en.wikipedia.org/wiki/RenderWare)
+[![RAGE](https://img.shields.io/badge/RAGE-242424?style=for-the-badge)](https://en.wikipedia.org/wiki/Rockstar_Advanced_Game_Engine)
 
-I mod GTA: San Andreas and GTA V with CLEO scripts, .asi plugins and GTA V natives. I've also built several private tools that make developing them easier.
+I mod GTA: SA and GTA V with CLEO, .asi and natives, and I’ve built a few private tools to make it easier.
 
 ## 3D Modeling & Mapping
 
 [![Blender](https://img.shields.io/badge/Blender-242424?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
 [![ZModeler](assets/zmodeler.svg)](https://www.zmodeler3.com/ "ZModeler")
 
-![Vehicle & Map Modeling](assets/modeling.svg)
-![Mapping](assets/mapping.svg)
+[![Vehicle & Map Modeling](assets/modeling.svg)](https://en.wikipedia.org/wiki/3D_modeling)
+[![Mapping](assets/mapping.svg)](https://en.wikipedia.org/wiki/Level_design)
 
-I model maps, vehicles and general assets, and I've done mapping for SA-MP and GTA V (FiveM, and previously RageMP).
+Maps, vehicles and general models. I’ve mapped for SA-MP and GTA V (FiveM, and RageMP back in the day).
 
 ## Frameworks & Development
 
@@ -86,7 +88,7 @@ I model maps, vehicles and general assets, and I've done mapping for SA-MP and G
 
 [![Bash](https://img.shields.io/badge/Bash-242424?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![Linux](https://img.shields.io/badge/Linux-242424?style=for-the-badge&logo=linux&logoColor=white)](https://kernel.org/)
-![Linux CLI Tools](assets/linux-tools.svg)
+[![Linux CLI Tools](assets/linux-tools.svg)](https://en.wikipedia.org/wiki/GNU_Core_Utilities)
 
 [![Zed](https://img.shields.io/badge/Zed-242424?style=for-the-badge&logo=zedindustries&logoColor=white)](https://zed.dev/)
 [![Git](https://img.shields.io/badge/Git-242424?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
@@ -100,38 +102,49 @@ I model maps, vehicles and general assets, and I've done mapping for SA-MP and G
 
 **Ant IDE**
 
-An IDE I started because I wanted VS Code's comfort and extension compatibility with Zed's performance, without having to choose between them or break existing workflows. I tried Lapce, but it wasn't quite what I was looking for, so I decided to build my own.
+My own IDE: VS Code’s comfort and extensions with Zed’s speed. I tried [Lapce](https://github.com/lapce/lapce), but it wasn’t quite it.
 
-**pawn-zed**
+<a href="https://github.com/paragon506/pawn-zed"><img src="assets/pawn-zed.svg" alt="pawn-zed logo" width="96"></a>
 
-I wanted to use Zed for Pawn development, but there weren't any extensions with the features I needed. So I went through the existing work, fixed things and combined it into my own extension, with syntax highlighting and additional language features.
+**[pawn-zed](https://github.com/paragon506/pawn-zed)**
+
+Pawn support for Zed. It didn’t have what I needed, so I fixed up the existing work and made my own, with highlighting and extra language features.
 
 **pawn-lapce**
 
-After working on Pawn support for Zed, I thought: why not help Lapce too? So I started contributing to its Pawn support as well.
+After Zed, I started helping with Pawn support for Lapce too.
+
+**[AlphaMe](https://github.com/paragon506/alphame-md)**
+
+My own project for downloading and compressing audio from YouTube Music, Spotify playlists and direct links. Built with Node.js, Express, FFmpeg and yt-dlp.
 
 **BloodLang & Rust**
 
-Currently working on multiple projects using both.
+Working on a few projects with both.
 
 ## Currently Exploring
 
-![Rune](https://img.shields.io/badge/Rune_(UI)-242424?style=for-the-badge&logo=rust&logoColor=white)
-![egui](https://img.shields.io/badge/egui-242424?style=for-the-badge&logo=rust&logoColor=white)
-![wgpu](https://img.shields.io/badge/wgpu-242424?style=for-the-badge&logo=rust&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-242424?style=for-the-badge&logo=vulkan&logoColor=white)
+[![Rune](https://img.shields.io/badge/Rune_(UI)-242424?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/anomalyco/rune)
+[![egui](https://img.shields.io/badge/egui-242424?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/emilk/egui)
+[![wgpu](https://img.shields.io/badge/wgpu-242424?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/gfx-rs/wgpu)
+[![Vulkan](https://img.shields.io/badge/Vulkan-242424?style=for-the-badge&logo=vulkan&logoColor=white)](https://www.vulkan.org/)
 
-**Native rendering in Rust**, inspired by projects like [Zed](https://zed.dev/) (with its own GPUI framework), [OpenCode](https://github.com/anomalyco/opencode-rune) (built on Rune), Aeri, Fastframe, spotifast and other recent work.
+Looking into **native rendering in Rust**, inspired by [Zed](https://zed.dev/), [OpenCode](https://github.com/anomalyco/opencode-rune), Aeri, Fastframe, spotifast and others.
 
-[Pingora](https://github.com/cloudflare/pingora) and its approach to building network services with Rust.
+Also [Pingora](https://github.com/cloudflare/pingora), for network services in Rust.
 
 ## Contact
 
-![Discord](https://img.shields.io/badge/Discord-paragon506-242424?style=for-the-badge&logo=discord&logoColor=white)
+[![Discord](https://img.shields.io/badge/Discord-paragon506-242424?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/)
 
 ## Languages
 
-![EN](assets/en.svg)
-![ES](assets/es.svg)
-![IT](assets/it.svg)
-![FR](assets/fr.svg)
+[![EN](assets/en.svg)](https://en.wikipedia.org/wiki/English_language)
+[![ES](assets/es.svg)](https://en.wikipedia.org/wiki/Spanish_language)
+[![IT](assets/it.svg)](https://en.wikipedia.org/wiki/Italian_language)
+[![FR](assets/fr.svg)](https://en.wikipedia.org/wiki/French_language)
+
+## GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=paragon506&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=paragon506&layout=compact&theme=tokyonight&hide_border=true)
