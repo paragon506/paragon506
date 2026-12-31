@@ -116,6 +116,13 @@ Currently working on multiple projects using both.
 
 ## Currently Exploring
 
+![Rune](https://img.shields.io/badge/Rune_(UI)-242424?style=for-the-badge&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/egui-242424?style=for-the-badge&logo=rust&logoColor=white)
+![wgpu](https://img.shields.io/badge/wgpu-242424?style=for-the-badge&logo=rust&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-242424?style=for-the-badge&logo=vulkan&logoColor=white)
+
+**Native rendering in Rust**, inspired by projects like [Zed](https://zed.dev/) (with its own GPUI framework), [OpenCode](https://github.com/anomalyco/opencode-rune) (built on Rune), Aeri, Fastframe, spotifast and other recent work.
+
 [Pingora](https://github.com/cloudflare/pingora) and its approach to building network services with Rust.
 
 ## Contact
