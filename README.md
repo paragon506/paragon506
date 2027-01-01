@@ -9,6 +9,7 @@ I’ve been coding since I was 12, starting with HTML and JavaScript. I like bui
 <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="assets/badges/c.png" alt="C" height="28"></a>
 <a href="https://isocpp.org/"><img src="assets/badges/cpp.png" alt="C++" height="28"></a>
 <a href="https://www.rust-lang.org/"><img src="assets/badges/rust.png" alt="Rust" height="28"></a>
+<a href="https://go.dev/"><img src="assets/badges/go.png" alt="Go" height="28"></a>
 <a href="https://www.compuphase.com/pawn/"><img src="assets/badges/pawn.png" alt="Pawn" height="28"></a>
 <a href="https://www.lua.org/"><img src="assets/badges/lua.png" alt="Lua" height="28"></a>
 
